@@ -1,0 +1,10 @@
+Customer_ID,Customer_Name,Validation_Status,Issues_Found
+101,Arun Kumar,VALID,No Issues
+102,Priya,VALID,No Issues
+103,Ravi,INVALID,Missing Email
+104,Unknown,INVALID,Missing Customer Name
+105,Divya,INVALID,Invalid Email
+106,Karthik,INVALID,Missing Phone
+107,Meena,VALID,No Issues
+108,Suresh,INVALID,Missing City
+109,Anitha,VALID,No Issues

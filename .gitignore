@@ -1,0 +1,17 @@
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+
+# Sensitive database files
+mysql-init.txt
+
+# Virtual environment
+venv/
+.venv/
+
+# VS Code settings
+.vscode/
